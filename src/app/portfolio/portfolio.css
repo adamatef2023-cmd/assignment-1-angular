@@ -1,0 +1,31 @@
+    .col-lg-4 {
+        flex: 0 0 auto;
+        width: 33.33333333%;
+    }
+    .position-relative {
+    position: relative !important;
+}
+
+.overflow-hidden {
+    overflow: hidden !important;
+}
+
+
+.layer{
+    background-color: #1abc9ce6;
+    opacity: 0;
+    cursor: pointer;
+    transition: .6s opacity;
+}
+.inner:hover .layer{
+    opacity: 1;
+}
+.line{
+    background-color: rgb(44, 62, 80);
+    height: 4px;
+    width: 80px
+}
+
+.me-3 {
+    margin-right: 1rem !important;
+}

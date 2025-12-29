@@ -1,0 +1,22 @@
+.home{
+    background-color:#20c997;
+}
+
+img{
+    width: 250px;
+}
+
+img, svg {
+    vertical-align: middle;
+}
+
+
+.line{
+    background-color: white;
+    height: 4px;
+    width: 80px
+}
+
+.me-3 {
+    margin-right: 1rem !important;
+}

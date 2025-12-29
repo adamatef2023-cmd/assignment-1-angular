@@ -1,0 +1,94 @@
+<div  style="margin-top: 86px; ">
+ 
+ <div class="mb-4">
+      <div class="pt-3 conatiner">
+       
+          <div  class="text-center pt-4" >
+            <h2  class="text-uppercase mb-3 fs-1 fw-bolder">conatct section</h2>
+            <div  class="d-flex align-items-center justify-content-center mb-3">
+              <div
+                
+                class="line me-3"
+                
+              ></div>
+              <i  class="fa-solid fa-star"></i>
+              <div
+                
+                class="line ms-3"
+               
+              ></div>
+            </div></div
+        >
+        <form novalidate=""
+          action=""
+          class="w-50 p-3 mx-auto mt-5 ng-untouched ng-pristine ng-valid" >
+         
+         
+          <div class="mb-3 overflow-hidden">
+          <label for="userName" class="position-relative" [class.top-0]="name.length>0"
+            >userName : </label
+          ><input
+            id="userName"
+            [(ngModel)]="name"
+            type="text"
+            placeholder="userName"
+            name="userName"
+            class="form-control border-0 border-bottom py-3 position-relative ng-untouched ng-pristine ng-valid" />
+        
+          </div>
+
+          <div class="mb-3 overflow-hidden">
+          <label for="userAge" class="position-relative  " [class.top-0]="age.length>0"
+            >userAge : </label
+          ><input
+           
+            id="userAge"
+            [(ngModel)]="age"
+            type="text"
+            placeholder="userAge"
+            name="userName"
+            class="form-control border-0 border-bottom py-3 position-relative ng-untouched ng-pristine ng-valid"
+          />
+        </div>
+          
+          <div class="mb-3 overflow-hidden">
+          <label for="userEmail" class="position-relative  " [class.top-0]="email.length>0"
+            >userEmail : </label
+          ><input
+           
+            id="userEmail"
+            [(ngModel)]="email"
+            type="text"
+            placeholder="userEmail"
+            name="userName"
+            class="form-control border-0 border-bottom py-3 position-relative ng-untouched ng-pristine ng-valid"
+          />
+        </div>
+          
+          
+          <div class="mb-3 overflow-hidden">
+          <label for="userPassword" class="position-relative  " [class.top-0]="password.length>0"
+            >userPassword : </label
+          ><input
+           
+            id="userPassword"
+            [(ngModel)]="password"
+            type="text"
+            placeholder="userPassword"
+            name="userName"
+            class="form-control border-0 border-bottom py-3 position-relative ng-untouched ng-pristine ng-valid"
+          />
+        </div>
+        
+        <button
+           
+            class="btn mt-4 text-white"
+            style="background-color: #1abc9c"
+          >
+            send Message
+          </button>
+        </form>
+      </div>
+    </div>
+
+</div>

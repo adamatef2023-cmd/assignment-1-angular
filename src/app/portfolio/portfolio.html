@@ -1,0 +1,42 @@
+<div style="margin-top: 92px;">
+  
+ 
+    <div class="mb-4">
+      <div class="pt-4">
+       
+            <div  class="text-center pt-4" >
+            <h2  class="text-uppercase mb-3 fs-1 fw-bolder">
+              portfolio component
+            </h2>
+            <div  class="d-flex align-items-center justify-content-center mb-3">
+             
+            <div class="line me-3" ></div>
+              <i  class="fa-solid fa-star"></i>
+              <div  class="line ms-3"></div>
+              
+            </div></div>
+       
+        <div class="container">
+          <div class="row g-5">
+            @for (item of imgs; track item.id) {
+              <div class="col-lg-4 col-md-6">
+                <div class="inner rounded-3 overflow-hidden position-relative" (click)="onSelect(item.imgSrc)">
+                 <img [src]="item.imgSrc" class="w-100" alt="">
+                  <div
+                   
+                    class="layer position-absolute start-0 w-100 top-0 h-100 d-flex justify-content-center align-items-center">
+                    <i class="text-white fa-solid fa-plus fa-6x"></i>
+                  </div>
+                </div>
+              </div>
+            }
+           
+        
+          </div>
+        </div>
+      </div>
+      <div [class.d-none]="!isModalShowed" (click)="closeModal($event,img)" 
+          class="model__ position-fixed start-0 w-100 top-0 h-100 bg-primary bg-opacity-25 d-flex justify-content-center align-items-center">
+        <img #img alt="" class="w-50" [src]="imgSelected" />
+      </div></div>
+</div>

@@ -1,0 +1,17 @@
+
+#nav {
+    background-color:rgb(55, 55, 90);
+    
+    transition: .6s padding;
+}
+
+.navbar-expand-lg .navbar-nav {
+        flex-direction: row;
+    }
+        .mb-lg-0 {
+        margin-bottom: 0 !important;
+    }
+
+.ms-auto {
+    margin-left: auto !important;
+}
